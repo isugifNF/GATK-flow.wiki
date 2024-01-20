@@ -1,18 +1,8 @@
 # Input Data Types
 
-
-## DNAseq
-
-<img width="901" alt="Visuals" src="https://github.com/isugifNF/GATK-flow/assets/1077254/c5ea3840-8ddc-4037-beea-7c8634589821">
-
-## RNAseq
-
-<img width="901" alt="Visuals copy" src="https://github.com/isugifNF/GATK-flow/assets/1077254/3025b07d-95d1-417d-a6a2-2a60cd7af802">
-
-## PacBio LongRead
-
-<img width="901" alt="Visuals copy 2" src="https://github.com/isugifNF/GATK-flow/assets/1077254/33a1991a-8f04-49b1-86ae-b76b82aad8cf">
-
+| DNAseq | RNAseq | PacBio LongRead |
+|:--|:--|:--|
+|<img alt="Visuals" src="https://github.com/isugifNF/GATK-flow/assets/1077254/20e8bb50-0ffc-4a8d-8a4a-2d994b2664a3"> | <img alt="Visuals copy" src="https://github.com/isugifNF/GATK-flow/assets/1077254/14dc7c5f-9df4-4d93-8bdd-607c9f449d67"> | <img alt="Visuals copy 2" src="https://github.com/isugifNF/GATK-flow/assets/1077254/fa478ccd-7048-4742-b973-f64961d9cdff"> |
 
 # Overview of Pipeline
 
